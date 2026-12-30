@@ -30,7 +30,7 @@
 
   <main class="wrap">
     <h1>Privacy Policy</h1>
-    <p class="muted">Last updated: October 3, 2026 · <a href="/privacy/" lang="fr">Version française</a></p>
+    <p class="muted">Last updated: December 30, 2026 · <a href="/privacy/" lang="fr">Version française</a></p>
 
     <p>This policy explains what data Jonesy Games ("we") collects when you play <strong>Battle Maidens</strong>, why, how long we keep it and how to exercise your rights. The French version is the reference version.</p>
 
@@ -46,7 +46,7 @@
           <tr><td><strong>Third-party sign-in</strong> (optional): identifier provided by Game Center, Sign in with Apple, Google Play Games or Google.</td><td>Let you recover your account on another device.</td></tr>
           <tr><td><strong>Game progress</strong>: cards, decks, virtual currencies, leagues, tournaments, albums, tutorial progress.</td><td>Run the game.</td></tr>
           <tr><td><strong>In-app purchases</strong>: transaction identifier and purchased product, provided by the App Store or Google Play.</td><td>Verify and credit your purchase, prevent fraud. We never receive your payment details.</td></tr>
-          <tr><td><strong>Technical data</strong>: IP address, date and technical content of requests sent to our servers.</td><td>Security, abuse prevention, troubleshooting.</td></tr>
+          <tr><td><strong>Technical data</strong>: IP address, date and technical content of requests sent to our servers, error reports from our servers.</td><td>Security, abuse prevention, troubleshooting.</td></tr>
         </tbody>
       </table>
     </div>
@@ -55,12 +55,19 @@
     <h2>3. Legal bases</h2>
     <ul>
       <li><strong>Performance of a contract</strong> (the game's terms of use): account, progress, purchases.</li>
-      <li><strong>Legitimate interest</strong>: security, fraud prevention, technical logs.</li>
+      <li><strong>Legitimate interest</strong>: security, fraud prevention, technical logs, error reports, backups.</li>
       <li><strong>Consent</strong>: personalized advertising, once it is offered (see section 5).</li>
     </ul>
 
     <h2>4. Hosting and recipients</h2>
-    <p>Game data is hosted in France by OVHcloud. It is never sold or rented. Only the Jonesy Games team can access it, together with the technical providers strictly required to run the service (hosting provider, Apple and Google for sign-in and payments, under their own policies).</p>
+    <p>Game data is hosted in France by OVHcloud. It is never sold or rented. Only the Jonesy Games team can access it, together with the technical providers strictly required to run the service, each for its own part:</p>
+    <ul>
+      <li><strong>OVHcloud</strong> (France): hosting of the game and its data.</li>
+      <li><strong>Backblaze</strong> (data stored in the Netherlands): backup copy of the game data, so that we can restore it after a failure.</li>
+      <li><strong>Sentry</strong> (data stored in Germany): error reports from our servers. A report contains the technical details of the error and a truncated player identifier. It is designed not to contain any email address, password or IP address.</li>
+      <li><strong>Apple and Google</strong>: sign-in and payments, under their own policies.</li>
+    </ul>
+    <p>Backblaze and Sentry are US companies. If data had to be processed outside the European Union, that transfer would be covered by the safeguards required by the GDPR, such as the European Commission's standard contractual clauses.</p>
 
     <h2>5. Advertising (coming later)</h2>
     <p>A future version of Battle Maidens may offer <strong>optional rewarded ads</strong> served by Google AdMob. If so:</p>
@@ -75,9 +82,10 @@
     <h2>6. Retention</h2>
     <ul>
       <li>Account and progress: as long as the account exists. After a deletion request, erased within 30 days.</li>
-      <li>Server backups: rotated out no later than 30 days after account deletion.</li>
+      <li>Backups: rotated out no later than about 4 months after account deletion. In addition, we keep the copies made before each server update, limited to the ten most recent.</li>
       <li>Purchase records: for the period required by accounting and legal obligations.</li>
       <li>Technical logs: 30 days maximum.</li>
+      <li>Error reports: 90 days maximum.</li>
     </ul>
 
     <h2>7. Your rights</h2>
